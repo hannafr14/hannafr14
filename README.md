@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hi, I'm Anna</h1>
+<h1 align="center"> 👋Hi, I'm Hanna </h1>
 
 <h3 align="center">Junior Fullstack Developer | Web Development Student</h3>
 
@@ -17,11 +17,8 @@
 ## 📫 Contact with me
 
 <p align="center">
-  <a href="YOUR-LINKEDIN-LINK">
+  <a href="https://www.linkedin.com/in/hanna-frolova-6663601b6/">
     <img src="https://skillicons.dev/icons?i=linkedin" width="60" />
-  </a>
-  <a href="https://github.com/YOUR-GITHUB-USERNAME">
-    <img src="https://skillicons.dev/icons?i=github" width="60" />
   </a>
 </p>
 
@@ -32,20 +29,15 @@
 ### Currently working with:
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,figma,npm,nodejs,bootstrap,sass" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,figma,npm,nodejs,sass,pinia,bash,vitest" />
 </p>
 
 ### Next on my roadmap:
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,tailwind,mongodb,mysql,postgres,docker,express" />
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,docker,postman" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight" />
-</p>
+<p align="center">🌸 Thanks for visiting my profile 🌸</p>
